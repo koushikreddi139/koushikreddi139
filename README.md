@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Koushik 👋
 
-<!--
-**koushikreddi139/koushikreddi139** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE Student  
+⚙️ Learning DevOps, Cloud & Automation  
+🐧 Currently working with Linux, Git, Docker, and AWS  
+📚 Building projects and documenting my learning journey  
 
-Here are some ideas to get you started:
+## Current Focus
+- Linux Administration
+- Docker & Containers
+- CI/CD Pipelines
+- AWS Cloud
+- Kubernetes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects I'm Building
+- Linux Learning Journey
+- Bash Automation Scripts
+- Dockerized Applications
+- DevOps Mini Projects
+
+## Connect With Me
+- LinkedIn: [www.linkedin.com/in/koushik-reddi-5b072b358]
